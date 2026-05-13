@@ -1,0 +1,331 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>О компании - КабельNet</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800;900&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="loader"><div class="loader__ring"></div></div>
+    <header class="topbar">
+      <nav class="nav">
+        <a class="brand" href="index.html"
+          ><span class="brand__logo"
+            ><i class="fa-solid fa-satellite-dish"></i></span
+          ><span>КабельNet<small>интернет и телевидение</small></span></a
+        ><button class="icon-btn hamburger">
+          <i class="fa-solid fa-bars"></i>
+        </button>
+        <div class="menu">
+          <a href="index.html"><i class="fa-solid fa-house"></i> Главная</a
+          ><a href="services.html"><i class="fa-solid fa-wifi"></i> Услуги</a>
+          <div class="dropdown">
+            <button class="dropdown__btn">
+              <i class="fa-solid fa-layer-group"></i> Компания
+            </button>
+            <div class="dropdown__menu">
+              <a href="#history">История</a><a href="#team">Команда</a
+              ><a href="#cert">Сертификаты</a>
+            </div>
+          </div>
+          <a class="active" href="about.html"
+            ><i class="fa-solid fa-building"></i> О компании</a
+          ><a href="contact.html"
+            ><i class="fa-solid fa-headset"></i> Контакты</a
+          >
+        </div>
+        <div class="nav__tools">
+          <label class="search"
+            ><i class="fa-solid fa-magnifying-glass"></i
+            ><input type="search" placeholder="Поиск" /></label
+          ><button class="icon-btn" data-theme>
+            <i class="fa-solid fa-moon"></i></button
+          ><button class="btn" data-open-modal>
+            <i class="fa-solid fa-plug-circle-bolt"></i> Подключить услуги
+          </button>
+        </div>
+      </nav>
+    </header>
+    <main class="container">
+      <div class="breadcrumb">
+        <a href="index.html">Главная</a> / О компании
+      </div>
+      <section class="page-hero reveal">
+        <p class="eyebrow">о компании</p>
+        <h1>
+          Мы строим цифровую инфраструктуру для комфортного дома и бизнеса
+        </h1>
+        <p>
+          КабельNet объединяет инженерную сеть, телевизионный сервис, биллинг и
+          поддержку в современной онлайн системе.
+        </p>
+      </section>
+      <section class="section grid grid-2 reveal" id="history">
+        <div>
+          <p class="eyebrow">история</p>
+          <h2>От локальной кабельной сети до умной платформы обслуживания</h2>
+          <p>
+            Компания начала с подключения нескольких кварталов, а сегодня
+            обслуживает десятки тысяч абонентов, внедряет FTTH, цифровое ТВ и
+            автоматизированные заявки.
+          </p>
+        </div>
+        <div class="video-block">
+          <button class="btn">
+            <i class="fa-solid fa-play"></i> Видео о компании
+          </button>
+        </div>
+      </section>
+      <section class="section grid grid-3 reveal">
+        <div class="card">
+          <div class="icon"><i class="fa-solid fa-bullseye"></i></div>
+          <h3>Миссия</h3>
+          <p>
+            Делать связь понятной, надежной и доступной через цифровые
+            инструменты.
+          </p>
+        </div>
+        <div class="card">
+          <div class="icon"><i class="fa-solid fa-chart-line"></i></div>
+          <h3>Цели</h3>
+          <p>
+            Расширять покрытие, повышать скорость и автоматизировать клиентский
+            сервис.
+          </p>
+        </div>
+        <div class="card">
+          <div class="icon"><i class="fa-solid fa-award"></i></div>
+          <h3>Достижения</h3>
+          <p>
+            48 000 клиентов, 99,4% доступности сети и собственный центр
+            мониторинга.
+          </p>
+        </div>
+      </section>
+      <section class="section reveal">
+        <div class="section__head">
+          <div>
+            <p class="eyebrow">развитие</p>
+            <h2>Timeline компании</h2>
+          </div>
+        </div>
+        <div class="timeline">
+          <div class="timeline__item glass">
+            <h3>2016</h3>
+            <p>Запуск первой кабельной сети и абонентской базы.</p>
+          </div>
+          <div class="timeline__item glass">
+            <h3>2019</h3>
+            <p>Внедрение цифрового телевидения и HD-пакетов.</p>
+          </div>
+          <div class="timeline__item glass">
+            <h3>2022</h3>
+            <p>Переход на FTTH и запуск личного кабинета.</p>
+          </div>
+          <div class="timeline__item glass">
+            <h3>2026</h3>
+            <p>
+              Автоматизированная информационная система обслуживания и
+              AI-мониторинг.
+            </p>
+          </div>
+        </div>
+      </section>
+      <section class="section reveal" id="team">
+        <div class="section__head">
+          <div>
+            <p class="eyebrow">команда</p>
+            <h2>Наши специалисты</h2>
+          </div>
+        </div>
+        <div class="grid grid-4">
+          <div class="team-card card">
+            <img
+              src="https://images.unsplash.com/photo-1560250097-0b93528c311a?auto=format&fit=crop&w=500&q=80"
+              alt=""
+            />
+            <h3>Эльдар Рзаев</h3>
+            <p>Технический директор</p>
+          </div>
+          <div class="team-card card">
+            <img
+              src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=500&q=80"
+              alt=""
+            />
+            <h3>Айдан Керимова</h3>
+            <p>Руководитель поддержки</p>
+          </div>
+          <div class="team-card card">
+            <img
+              src="https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?auto=format&fit=crop&w=500&q=80"
+              alt=""
+            />
+            <h3>Мурад Сафаров</h3>
+            <p>Сетевой инженер</p>
+          </div>
+          <div class="team-card card">
+            <img
+              src="https://images.unsplash.com/photo-1580489944761-15a19d654956?auto=format&fit=crop&w=500&q=80"
+              alt=""
+            />
+            <h3>Сабина Алиева</h3>
+            <p>Менеджер проектов</p>
+          </div>
+        </div>
+      </section>
+      <section class="section reveal">
+        <div class="grid grid-3">
+          <div class="card">
+            <h3>Партнеры</h3>
+            <p>
+              Cisco, Huawei, Samsung, LG, платежные системы Visa и MasterCard.
+            </p>
+          </div>
+          <div class="card">
+            <h3>Преимущества</h3>
+            <p>
+              Прозрачные тарифы, быстрый монтаж, онлайн-заявки и единая история
+              обращений.
+            </p>
+          </div>
+          <div class="card">
+            <h3>Технологии</h3>
+            <p>
+              FTTH, IPTV, облачный биллинг, мониторинг узлов и защищенные
+              платежи.
+            </p>
+          </div>
+        </div>
+      </section>
+      <section class="section reveal" id="cert">
+        <div class="section__head">
+          <div>
+            <p class="eyebrow">документы</p>
+            <h2>Сертификаты и лицензии</h2>
+          </div>
+        </div>
+        <div class="grid grid-3">
+          <div class="card">
+            <div class="icon"><i class="fa-solid fa-file-signature"></i></div>
+            <h3>Лицензия оператора</h3>
+            <p>Право предоставления телекоммуникационных услуг.</p>
+          </div>
+          <div class="card">
+            <div class="icon"><i class="fa-solid fa-certificate"></i></div>
+            <h3>Сертификат качества</h3>
+            <p>Контроль процессов подключения и поддержки абонентов.</p>
+          </div>
+          <div class="card">
+            <div class="icon"><i class="fa-solid fa-lock"></i></div>
+            <h3>Защита данных</h3>
+            <p>Регламенты хранения платежной и клиентской информации.</p>
+          </div>
+        </div>
+      </section>
+      <section class="section reveal">
+        <h2>FAQ</h2>
+        <div class="faq-item">
+          <button class="faq-q">
+            Где доступно покрытие?<i class="fa-solid fa-plus"></i>
+          </button>
+          <div class="faq-a">
+            <p>
+              Покрытие проверяется по адресу через заявку или контактный центр.
+            </p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q">
+            Компания обслуживает бизнес?<i class="fa-solid fa-plus"></i>
+          </button>
+          <div class="faq-a">
+            <p>
+              Да, доступны отдельные SLA, статические IP и ТВ для коммерческих
+              помещений.
+            </p>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer class="footer">
+      <div class="container footer__grid">
+        <div>
+          <h3>КабельNet</h3>
+          <p>Современный оператор интернет и ТВ услуг.</p>
+          <div class="payments">
+            <i class="fa-brands fa-cc-visa"></i
+            ><i class="fa-brands fa-cc-mastercard"></i
+            ><i class="fa-brands fa-cc-paypal"></i>
+          </div>
+        </div>
+        <div>
+          <h3>О компании</h3>
+          <ul>
+            <li>История</li>
+            <li>Миссия</li>
+            <li>Команда</li>
+            <li>Лицензии</li>
+          </ul>
+        </div>
+        <div>
+          <h3>Услуги</h3>
+          <ul>
+            <li>Интернет</li>
+            <li>Телевидение</li>
+            <li>Комбо</li>
+          </ul>
+        </div>
+        <div>
+          <h3>Поддержка</h3>
+          <ul>
+            <li>FAQ</li>
+            <li>Онлайн-чат</li>
+            <li>Заявки</li>
+          </ul>
+        </div>
+        <div>
+          <h3>Подписка</h3>
+          <input placeholder="Email" /><button class="btn">Подписаться</button>
+        </div>
+      </div>
+      <div class="container footer__bottom">
+        <span>© 2026 КабельNet</span
+        ><span>Карта сайта · Политика конфиденциальности</span>
+      </div>
+    </footer>
+    <div class="floating">
+      <button class="icon-btn" id="toTop">
+        <i class="fa-solid fa-arrow-up"></i></button
+      ><button class="icon-btn" data-open-modal>
+        <i class="fa-solid fa-comments"></i>
+      </button>
+    </div>
+    <div class="cookie glass">
+      <p>Мы используем cookie для улучшения сайта.</p>
+      <button class="btn" id="cookieAccept">Принять</button>
+    </div>
+    <div class="modal hide" id="connectModal">
+      <div class="modal__box glass">
+        <button class="icon-btn modal__close" data-close-modal>
+          <i class="fa-solid fa-xmark"></i>
+        </button>
+        <h2>Связаться с нами</h2>
+        <div class="field"><input placeholder="Ваше имя" /></div>
+        <div class="field"><input placeholder="Телефон" /></div>
+        <button class="btn" data-close-modal>Отправить</button>
+      </div>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>

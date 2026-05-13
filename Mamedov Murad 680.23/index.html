@@ -1,0 +1,485 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>КабельNet - онлайн система кабельного и ТВ обслуживания</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800;900&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="loader"><div class="loader__ring"></div></div>
+    <header class="topbar">
+      <nav class="nav">
+        <a class="brand" href="index.html"
+          ><span class="brand__logo"
+            ><i class="fa-solid fa-satellite-dish"></i></span
+          ><span>КабельNet<small>интернет и телевидение</small></span></a
+        >
+        <button class="icon-btn hamburger" aria-label="Открыть меню">
+          <i class="fa-solid fa-bars"></i>
+        </button>
+        <div class="menu">
+          <a class="active" href="index.html"
+            ><i class="fa-solid fa-house"></i> Главная</a
+          >
+          <a href="services.html"><i class="fa-solid fa-wifi"></i> Услуги</a>
+          <div class="dropdown">
+            <button class="dropdown__btn">
+              <i class="fa-solid fa-layer-group"></i> Разделы
+            </button>
+            <div class="dropdown__menu">
+              <a href="#faq">FAQ</a><a href="#news">Новости</a
+              ><a href="#tech">Технологии</a>
+            </div>
+          </div>
+          <a href="about.html"
+            ><i class="fa-solid fa-building"></i> О компании</a
+          >
+          <a href="contact.html"
+            ><i class="fa-solid fa-headset"></i> Контакты</a
+          >
+        </div>
+        <div class="nav__tools">
+          <label class="search"
+            ><i class="fa-solid fa-magnifying-glass"></i
+            ><input type="search" placeholder="Поиск услуг"
+          /></label>
+          <button class="icon-btn" data-theme aria-label="Сменить тему">
+            <i class="fa-solid fa-moon"></i>
+          </button>
+          <button class="btn" data-open-modal>
+            <i class="fa-solid fa-plug-circle-bolt"></i> Подключить услуги
+          </button>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="hero__panel">
+          <p class="eyebrow">онлайн информационная система обслуживания</p>
+          <h1>
+            Скоростной интернет, цифровое ТВ и поддержка в одном личном кабинете
+          </h1>
+          <p>
+            КабельNet помогает подключать услуги, управлять тарифами, оплачивать
+            счета, отслеживать заявки и получать стабильное телевидение без
+            лишних звонков.
+          </p>
+          <div class="hero__actions">
+            <button class="btn" data-open-modal>
+              <i class="fa-solid fa-rocket"></i> Подключиться</button
+            ><a class="btn secondary" href="services.html"
+              ><i class="fa-solid fa-list-check"></i> Смотреть тарифы</a
+            >
+          </div>
+          <div class="hero__metrics">
+            <div class="metric glass">
+              <strong>48 000+</strong><span>клиентов</span>
+            </div>
+            <div class="metric glass">
+              <strong>72 500</strong><span>подключений</span>
+            </div>
+            <div class="metric glass">
+              <strong>260+</strong><span>телеканалов</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section container reveal">
+        <div class="section__head">
+          <div>
+            <p class="eyebrow">популярные тарифы</p>
+            <h2>Пакеты для дома и офиса</h2>
+          </div>
+          <a class="btn secondary" href="services.html">Все услуги</a>
+        </div>
+        <div class="grid grid-3">
+          <article class="price-card">
+            <span class="badge">Популярно</span>
+            <h3>Домашний 100</h3>
+            <p>100 Мбит/с, 120 ТВ-каналов, онлайн-кинотеатр.</p>
+            <div class="price">29 AZN</div>
+            <button class="btn" data-open-modal>Подключить</button>
+          </article>
+          <article class="price-card">
+            <span class="badge">Выгодно</span>
+            <h3>Семейный 250</h3>
+            <p>250 Мбит/с, 180 каналов, родительский контроль.</p>
+            <div class="price">45 AZN</div>
+            <button class="btn" data-open-modal>Подключить</button>
+          </article>
+          <article class="price-card">
+            <span class="badge">Новинка</span>
+            <h3>Гига Премиум</h3>
+            <p>
+              1 Гбит/с, 260 каналов, статический IP и приоритетная поддержка.
+            </p>
+            <div class="price">79 AZN</div>
+            <button class="btn" data-open-modal>Подключить</button>
+          </article>
+        </div>
+      </section>
+
+      <section class="section container reveal">
+        <div class="grid grid-4">
+          <div class="card">
+            <div class="icon"><i class="fa-solid fa-bolt"></i></div>
+            <h3>Быстрое подключение</h3>
+            <p>
+              Монтаж в удобное время и активация заявки через онлайн кабинет.
+            </p>
+          </div>
+          <div class="card">
+            <div class="icon"><i class="fa-solid fa-shield-halved"></i></div>
+            <h3>Надежная сеть</h3>
+            <p>
+              Оптическая магистраль, резервирование узлов и постоянный
+              мониторинг.
+            </p>
+          </div>
+          <div class="card">
+            <div class="icon"><i class="fa-solid fa-tv"></i></div>
+            <h3>Умное ТВ</h3>
+            <p>
+              HD и 4K каналы, архив передач, пауза эфира и подборки контента.
+            </p>
+          </div>
+          <div class="card">
+            <div class="icon"><i class="fa-solid fa-mobile-screen"></i></div>
+            <h3>Личный кабинет</h3>
+            <p>
+              Оплата, заявки, история обращений и смена тарифа без визита в
+              офис.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section class="section container reveal">
+        <div class="promo">
+          <p class="eyebrow">акции и скидки</p>
+          <h2>Подключение 0 AZN и первый месяц ТВ в подарок</h2>
+          <p>
+            Для новых абонентов действует пакетный бонус при оформлении заявки
+            через сайт.
+          </p>
+          <button class="btn secondary" data-open-modal>
+            Получить предложение
+          </button>
+        </div>
+      </section>
+
+      <section class="section container reveal">
+        <div class="section__head">
+          <div>
+            <p class="eyebrow">клиенты говорят</p>
+            <h2>Отзывы абонентов</h2>
+          </div>
+        </div>
+        <div class="grid grid-3">
+          <div class="testimonial slide">
+            <div class="rating">★★★★★</div>
+            <p>
+              «Интернет стабилен даже вечером, а ТВ-пакеты удобно менять в
+              кабинете.»
+            </p>
+            <strong>Лейла Мамедова</strong>
+          </div>
+          <div class="testimonial slide">
+            <div class="rating">★★★★★</div>
+            <p>
+              «Подали заявку утром, мастер пришел после обеда. Все прозрачно и
+              быстро.»
+            </p>
+            <strong>Руслан Алиев</strong>
+          </div>
+          <div class="testimonial slide">
+            <div class="rating">★★★★☆</div>
+            <p>«Нравится онлайн-поддержка: статус обращения видно сразу.»</p>
+            <strong>Наргиз Гасанова</strong>
+          </div>
+        </div>
+      </section>
+
+      <section class="section container reveal" id="tech">
+        <div class="section__head">
+          <div>
+            <p class="eyebrow">новые технологии</p>
+            <h2>Наши технологии</h2>
+          </div>
+        </div>
+        <div class="grid grid-3">
+          <div class="card">
+            <div class="icon"><i class="fa-solid fa-network-wired"></i></div>
+            <h3>FTTH</h3>
+            <p>
+              Оптоволокно до квартиры для высокой скорости и низкой задержки.
+            </p>
+          </div>
+          <div class="card">
+            <div class="icon"><i class="fa-solid fa-cloud"></i></div>
+            <h3>Облачный биллинг</h3>
+            <p>Счета, платежи и уведомления обновляются в реальном времени.</p>
+          </div>
+          <div class="card">
+            <div class="icon"><i class="fa-solid fa-robot"></i></div>
+            <h3>AI-мониторинг</h3>
+            <p>
+              Система заранее выявляет перегрузки и помогает технической
+              поддержке.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section class="section container reveal">
+        <div class="section__head">
+          <div>
+            <p class="eyebrow">партнеры</p>
+            <h2>Работаем с ведущими платформами</h2>
+          </div>
+        </div>
+        <div class="partners">
+          <div class="partner">Cisco</div>
+          <div class="partner">Huawei</div>
+          <div class="partner">LG</div>
+          <div class="partner">Samsung</div>
+          <div class="partner">Visa</div>
+          <div class="partner">MasterCard</div>
+        </div>
+      </section>
+
+      <section class="section container reveal">
+        <div class="section__head">
+          <div>
+            <p class="eyebrow">оборудование</p>
+            <h2>Мини-галерея</h2>
+          </div>
+        </div>
+        <div class="gallery">
+          <img
+            src="https://images.unsplash.com/photo-1606904825846-647eb07f5be2?auto=format&fit=crop&w=500&q=80"
+            alt="Роутер"
+          />
+          <img
+            src="https://images.unsplash.com/photo-1597852074816-d933c7d2b988?auto=format&fit=crop&w=500&q=80"
+            alt="Сетевое оборудование"
+          />
+          <img
+            src="https://images.unsplash.com/photo-1593784991095-a205069470b6?auto=format&fit=crop&w=500&q=80"
+            alt="Телевидение"
+          />
+          <img
+            src="https://images.unsplash.com/photo-1603732551658-5fabbafa84eb?auto=format&fit=crop&w=500&q=80"
+            alt="Кабели"
+          />
+          <img
+            src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=500&q=80"
+            alt="Ноутбук"
+          />
+          <img
+            src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?auto=format&fit=crop&w=500&q=80"
+            alt="Модем"
+          />
+        </div>
+      </section>
+
+      <section class="section container reveal" id="faq">
+        <div class="section__head">
+          <div>
+            <p class="eyebrow">FAQ</p>
+            <h2>Часто задаваемые вопросы</h2>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q">
+            Как быстро подключают услуги?<i class="fa-solid fa-plus"></i>
+          </button>
+          <div class="faq-a">
+            <p>
+              Обычно подключение занимает один рабочий день после подтверждения
+              заявки.
+            </p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q">
+            Можно ли сменить тариф онлайн?<i class="fa-solid fa-plus"></i>
+          </button>
+          <div class="faq-a">
+            <p>
+              Да, смена тарифа доступна в личном кабинете и вступает в силу
+              после подтверждения.
+            </p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q">
+            Есть ли поддержка 24/7?<i class="fa-solid fa-plus"></i>
+          </button>
+          <div class="faq-a">
+            <p>
+              Онлайн-чат принимает обращения круглосуточно, операторы отвечают
+              по очереди заявок.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section class="section container reveal" id="news">
+        <div class="section__head">
+          <div>
+            <p class="eyebrow">новости</p>
+            <h2>Последние обновления</h2>
+          </div>
+        </div>
+        <div class="grid grid-3">
+          <article class="news-card">
+            <h3>Запущен архив ТВ-передач</h3>
+            <p>
+              Абоненты расширенных пакетов могут смотреть пропущенные программы
+              до 7 дней.
+            </p>
+          </article>
+          <article class="news-card">
+            <h3>Новые районы покрытия</h3>
+            <p>
+              Сеть КабельNet стала доступна в трех дополнительных жилых
+              комплексах.
+            </p>
+          </article>
+          <article class="news-card">
+            <h3>Обновлен личный кабинет</h3>
+            <p>Добавлены push-уведомления, быстрые платежи и история заявок.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section container reveal">
+        <div class="support-strip">
+          <div>
+            <h2>Подпишитесь на новости и акции</h2>
+            <p style="color: white">
+              Получайте уведомления о скидках, новых каналах и профилактических
+              работах.
+            </p>
+          </div>
+          <form class="actions">
+            <input type="email" placeholder="Ваш email" /><button
+              class="btn secondary"
+            >
+              Подписаться
+            </button>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container footer__grid">
+        <div>
+          <h3>КабельNet</h3>
+          <p>
+            Онлайн информационная система для кабельного и телевизионного
+            обслуживания: подключение, оплата, поддержка и управление услугами.
+          </p>
+          <div class="payments">
+            <i class="fa-brands fa-cc-visa"></i
+            ><i class="fa-brands fa-cc-mastercard"></i
+            ><i class="fa-brands fa-cc-paypal"></i>
+          </div>
+        </div>
+        <div>
+          <h3>Услуги</h3>
+          <ul>
+            <li><a href="services.html">Интернет</a></li>
+            <li><a href="services.html">Телевидение</a></li>
+            <li><a href="services.html">Комбо</a></li>
+            <li><a href="services.html">Для бизнеса</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3>Тарифы</h3>
+          <ul>
+            <li>Домашний</li>
+            <li>Семейный</li>
+            <li>Премиум</li>
+            <li>Гигабит</li>
+          </ul>
+        </div>
+        <div>
+          <h3>Поддержка</h3>
+          <ul>
+            <li><a href="contact.html">Контакты</a></li>
+            <li>Карта сайта</li>
+            <li>Политика конфиденциальности</li>
+            <li>Онлайн-чат</li>
+          </ul>
+        </div>
+        <div>
+          <h3>Галерея</h3>
+          <div class="mini-gallery">
+            <img
+              src="https://images.unsplash.com/photo-1606904825846-647eb07f5be2?auto=format&fit=crop&w=180&q=70"
+              alt=""
+            /><img
+              src="https://images.unsplash.com/photo-1597852074816-d933c7d2b988?auto=format&fit=crop&w=180&q=70"
+              alt=""
+            /><img
+              src="https://images.unsplash.com/photo-1593784991095-a205069470b6?auto=format&fit=crop&w=180&q=70"
+              alt=""
+            />
+          </div>
+          <button class="btn" data-open-modal>Обратная связь</button>
+        </div>
+      </div>
+      <div class="container footer__bottom">
+        <span>© 2026 КабельNet. Все права защищены.</span
+        ><span
+          ><i class="fa-solid fa-tv"></i> ТВ
+          <i class="fa-solid fa-wifi"></i> Интернет</span
+        >
+      </div>
+    </footer>
+
+    <div class="floating">
+      <button class="icon-btn" id="toTop" aria-label="Наверх">
+        <i class="fa-solid fa-arrow-up"></i></button
+      ><button class="icon-btn" data-open-modal aria-label="Онлайн чат">
+        <i class="fa-solid fa-comments"></i>
+      </button>
+    </div>
+    <div class="cookie glass">
+      <p>
+        Мы используем cookie для корректной работы личного кабинета и улучшения
+        сервиса.
+      </p>
+      <button class="btn" id="cookieAccept">Понятно</button>
+    </div>
+    <div class="modal hide" id="connectModal">
+      <div class="modal__box glass">
+        <button class="icon-btn modal__close" data-close-modal>
+          <i class="fa-solid fa-xmark"></i>
+        </button>
+        <h2>Заявка на подключение</h2>
+        <p>Оставьте контакты, и специалист подберет тариф.</p>
+        <div class="field"><input placeholder="Ваше имя" /></div>
+        <div class="field"><input placeholder="Телефон" /></div>
+        <button class="btn" data-close-modal>Отправить заявку</button>
+      </div>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>

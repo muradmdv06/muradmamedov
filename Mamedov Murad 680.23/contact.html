@@ -1,0 +1,254 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Контакты - КабельNet</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800;900&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="loader"><div class="loader__ring"></div></div>
+    <header class="topbar">
+      <nav class="nav">
+        <a class="brand" href="index.html"
+          ><span class="brand__logo"
+            ><i class="fa-solid fa-satellite-dish"></i></span
+          ><span>КабельNet<small>интернет и телевидение</small></span></a
+        ><button class="icon-btn hamburger">
+          <i class="fa-solid fa-bars"></i>
+        </button>
+        <div class="menu">
+          <a href="index.html"><i class="fa-solid fa-house"></i> Главная</a
+          ><a href="services.html"><i class="fa-solid fa-wifi"></i> Услуги</a>
+          <div class="dropdown">
+            <button class="dropdown__btn">
+              <i class="fa-solid fa-layer-group"></i> Помощь
+            </button>
+            <div class="dropdown__menu">
+              <a href="#support">Поддержка</a><a href="#faq">FAQ</a
+              ><a href="#map">Карта</a>
+            </div>
+          </div>
+          <a href="about.html"
+            ><i class="fa-solid fa-building"></i> О компании</a
+          ><a class="active" href="contact.html"
+            ><i class="fa-solid fa-headset"></i> Контакты</a
+          >
+        </div>
+        <div class="nav__tools">
+          <label class="search"
+            ><i class="fa-solid fa-magnifying-glass"></i
+            ><input type="search" placeholder="Поиск помощи" /></label
+          ><button class="icon-btn" data-theme>
+            <i class="fa-solid fa-moon"></i></button
+          ><button class="btn" data-open-modal>
+            <i class="fa-solid fa-plug-circle-bolt"></i> Подключить услуги
+          </button>
+        </div>
+      </nav>
+    </header>
+    <main class="container">
+      <div class="breadcrumb"><a href="index.html">Главная</a> / Контакты</div>
+      <section class="page-hero reveal">
+        <p class="eyebrow">контакты</p>
+        <h1>Свяжитесь с нами удобным способом</h1>
+        <p>
+          Оставьте заявку, напишите в онлайн-поддержку или приезжайте в офис
+          обслуживания.
+        </p>
+      </section>
+      <section class="section grid grid-2 reveal">
+        <form class="contact-card">
+          <h2>Форма обратной связи</h2>
+          <div class="field">
+            <label>Имя</label><input placeholder="Введите имя" />
+          </div>
+          <div class="field">
+            <label>Телефон</label><input placeholder="+994 __ ___ __ __" />
+          </div>
+          <div class="field">
+            <label>Email</label
+            ><input type="email" placeholder="mail@example.com" />
+          </div>
+          <div class="field">
+            <label>Сообщение</label
+            ><textarea placeholder="Опишите вопрос"></textarea>
+          </div>
+          <button class="btn" type="button">Отправить сообщение</button>
+        </form>
+        <div class="grid">
+          <div class="contact-card">
+            <div class="icon"><i class="fa-solid fa-phone"></i></div>
+            <h3>Телефоны</h3>
+            <p>+994 12 555 44 33<br />+994 50 777 22 11</p>
+          </div>
+          <div class="contact-card">
+            <div class="icon"><i class="fa-solid fa-envelope"></i></div>
+            <h3>Email</h3>
+            <p>support@kabelnet.az<br />sales@kabelnet.az</p>
+          </div>
+          <div class="contact-card">
+            <div class="icon"><i class="fa-solid fa-location-dot"></i></div>
+            <h3>Адрес офиса</h3>
+            <p>Баку, ул. Низами 88, бизнес-центр «Сигнал»</p>
+          </div>
+        </div>
+      </section>
+      <section class="section grid grid-3 reveal">
+        <div class="card">
+          <h3>График работы</h3>
+          <p>Пн-Пт: 09:00-19:00<br />Сб: 10:00-16:00<br />Онлайн-чат: 24/7</p>
+        </div>
+        <div class="card">
+          <h3>Соцсети</h3>
+          <p>
+            <i class="fa-brands fa-instagram"></i> Instagram ·
+            <i class="fa-brands fa-facebook"></i> Facebook ·
+            <i class="fa-brands fa-telegram"></i> Telegram
+          </p>
+        </div>
+        <div class="card">
+          <h3>Онлайн-поддержка</h3>
+          <p>
+            Создайте обращение, прикрепите скриншот и отслеживайте статус
+            заявки.
+          </p>
+          <button class="btn" data-open-modal>Открыть чат</button>
+        </div>
+      </section>
+      <section class="section reveal" id="map">
+        <div class="section__head">
+          <div>
+            <p class="eyebrow">карта</p>
+            <h2>Как нас найти</h2>
+          </div>
+        </div>
+        <div class="map">
+          <iframe
+            loading="lazy"
+            src="https://www.google.com/maps?q=Baku%20Nizami%20Street&output=embed"
+            title="Карта офиса КабельNet"
+          ></iframe>
+        </div>
+      </section>
+      <section class="section reveal" id="support">
+        <div class="support-strip">
+          <div>
+            <h2>Техническая поддержка</h2>
+            <p>
+              Диагностика линии, настройка роутера, проверка ТВ-сигнала и
+              консультации по личному кабинету.
+            </p>
+          </div>
+          <button class="btn secondary" data-open-modal>Создать заявку</button>
+        </div>
+      </section>
+      <section class="section reveal" id="faq">
+        <h2>FAQ</h2>
+        <div class="faq-item">
+          <button class="faq-q">
+            Что делать, если пропал интернет?<i class="fa-solid fa-plus"></i>
+          </button>
+          <div class="faq-a">
+            <p>
+              Перезагрузите роутер и создайте заявку, если связь не
+              восстановилась в течение 5 минут.
+            </p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q">
+            Можно ли перенести подключение на другой адрес?<i
+              class="fa-solid fa-plus"
+            ></i>
+          </button>
+          <div class="faq-a">
+            <p>
+              Да, оставьте заявку на перенос, и оператор проверит техническую
+              возможность.
+            </p>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer class="footer">
+      <div class="container footer__grid">
+        <div>
+          <h3>КабельNet</h3>
+          <p>Всегда рядом: офис, чат, телефон и единая система обращений.</p>
+          <div class="payments">
+            <i class="fa-brands fa-cc-visa"></i
+            ><i class="fa-brands fa-cc-mastercard"></i
+            ><i class="fa-brands fa-cc-paypal"></i>
+          </div>
+        </div>
+        <div>
+          <h3>Контакты</h3>
+          <ul>
+            <li>Телефоны</li>
+            <li>Email</li>
+            <li>Адрес</li>
+            <li>Соцсети</li>
+          </ul>
+        </div>
+        <div>
+          <h3>Услуги</h3>
+          <ul>
+            <li>Интернет</li>
+            <li>ТВ</li>
+            <li>Комбо</li>
+          </ul>
+        </div>
+        <div>
+          <h3>Поддержка</h3>
+          <ul>
+            <li>FAQ</li>
+            <li>Онлайн-чат</li>
+            <li>Техподдержка</li>
+          </ul>
+        </div>
+        <div>
+          <h3>Подписка</h3>
+          <input placeholder="Email" /><button class="btn">Подписаться</button>
+        </div>
+      </div>
+      <div class="container footer__bottom">
+        <span>© 2026 КабельNet</span
+        ><span>Карта сайта · Политика конфиденциальности</span>
+      </div>
+    </footer>
+    <div class="floating">
+      <button class="icon-btn" id="toTop">
+        <i class="fa-solid fa-arrow-up"></i></button
+      ><button class="icon-btn" data-open-modal>
+        <i class="fa-solid fa-comments"></i>
+      </button>
+    </div>
+    <div class="cookie glass">
+      <p>Cookie помогают быстрее открывать форму поддержки.</p>
+      <button class="btn" id="cookieAccept">Принять</button>
+    </div>
+    <div class="modal hide" id="connectModal">
+      <div class="modal__box glass">
+        <button class="icon-btn modal__close" data-close-modal>
+          <i class="fa-solid fa-xmark"></i>
+        </button>
+        <h2>Онлайн-поддержка</h2>
+        <div class="field"><input placeholder="Ваше имя" /></div>
+        <div class="field"><textarea placeholder="Ваш вопрос"></textarea></div>
+        <button class="btn" data-close-modal>Отправить в поддержку</button>
+      </div>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>

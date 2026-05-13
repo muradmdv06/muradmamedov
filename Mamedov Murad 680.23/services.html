@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Услуги и тарифы - КабельNet</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"><link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="loader"><div class="loader__ring"></div></div>
+  <header class="topbar"><nav class="nav"><a class="brand" href="index.html"><span class="brand__logo"><i class="fa-solid fa-satellite-dish"></i></span><span>КабельNet<small>интернет и телевидение</small></span></a><button class="icon-btn hamburger"><i class="fa-solid fa-bars"></i></button><div class="menu"><a href="index.html"><i class="fa-solid fa-house"></i> Главная</a><a class="active" href="services.html"><i class="fa-solid fa-wifi"></i> Услуги</a><div class="dropdown"><button class="dropdown__btn"><i class="fa-solid fa-layer-group"></i> Пакеты</button><div class="dropdown__menu"><a href="#internet">Интернет</a><a href="#tv">ТВ</a><a href="#combo">Комбо</a></div></div><a href="about.html"><i class="fa-solid fa-building"></i> О компании</a><a href="contact.html"><i class="fa-solid fa-headset"></i> Контакты</a></div><div class="nav__tools"><label class="search"><i class="fa-solid fa-magnifying-glass"></i><input type="search" placeholder="Поиск тарифа"></label><button class="icon-btn" data-theme><i class="fa-solid fa-moon"></i></button><button class="btn" data-open-modal><i class="fa-solid fa-plug-circle-bolt"></i> Подключить услуги</button></div></nav></header>
+
+  <main class="container">
+    <div class="breadcrumb"><a href="index.html">Главная</a> / Услуги</div>
+    <section class="page-hero reveal"><p class="eyebrow">тарифы и пакеты</p><h1>Выберите интернет, телевидение или выгодный комбо-пакет</h1><p>Фильтруйте услуги, сравнивайте параметры и рассчитывайте ежемесячную стоимость подключения.</p></section>
+
+    <section class="section reveal">
+      <div class="filters"><button class="filter-btn active" data-filter="all">Все</button><button class="filter-btn" data-filter="internet">Интернет</button><button class="filter-btn" data-filter="tv">ТВ</button><button class="filter-btn" data-filter="combo">Комбо</button></div>
+      <div class="grid grid-4">
+        <article class="service-card" data-type="internet"><span class="badge">Популярно</span><h3>Start 80</h3><p>80 Мбит/с, Wi-Fi консультация, базовая защита.</p><div class="rating">★★★★☆</div><div class="price">19 AZN</div><button class="btn" data-open-modal>Подключить</button></article>
+        <article class="service-card" data-type="internet"><span class="badge">Выгодно</span><h3>Home 150</h3><p>150 Мбит/с, стабильный стриминг и видеосвязь.</p><div class="rating">★★★★★</div><div class="price">29 AZN</div><button class="btn" data-open-modal>Подключить</button></article>
+        <article class="service-card" data-type="internet"><span class="badge">Новинка</span><h3>Giga 1000</h3><p>1000 Мбит/с, статический IP, приоритетный канал.</p><div class="rating">★★★★★</div><div class="price">59 AZN</div><button class="btn" data-open-modal>Подключить</button></article>
+        <article class="service-card" data-type="tv"><span class="badge">Популярно</span><h3>TV Комфорт</h3><p>140 каналов, HD-подборки, телегид и архив.</p><div class="rating">★★★★☆</div><div class="price">16 AZN</div><button class="btn" data-open-modal>Подключить</button></article>
+        <article class="service-card" data-type="tv"><span class="badge">Выгодно</span><h3>TV Премиум</h3><p>230 каналов, спорт, кино, детские и познавательные каналы.</p><div class="rating">★★★★★</div><div class="price">28 AZN</div><button class="btn" data-open-modal>Подключить</button></article>
+        <article class="service-card" data-type="combo"><span class="badge">Популярно</span><h3>Family Mix</h3><p>250 Мбит/с, 180 каналов, онлайн-кинотеатр.</p><div class="rating">★★★★★</div><div class="price">45 AZN</div><button class="btn" data-open-modal>Подключить</button></article>
+        <article class="service-card" data-type="combo"><span class="badge">Новинка</span><h3>Ultra 4K</h3><p>500 Мбит/с, 260 каналов, 4K-контент и роутер.</p><div class="rating">★★★★★</div><div class="price">69 AZN</div><button class="btn" data-open-modal>Подключить</button></article>
+        <article class="service-card" data-type="combo"><span class="badge">Выгодно</span><h3>Business Pro</h3><p>300 Мбит/с, ТВ для зоны ожидания, SLA поддержка.</p><div class="rating">★★★★☆</div><div class="price">89 AZN</div><button class="btn" data-open-modal>Подключить</button></article>
+      </div>
+    </section>
+
+    <section class="section reveal">
+      <div class="section__head"><div><p class="eyebrow">сравнение</p><h2>Таблица сравнения тарифов</h2></div></div>
+      <table><thead><tr><th>Тариф</th><th>Скорость</th><th>Каналы</th><th>Поддержка</th><th>Цена</th></tr></thead><tbody><tr><td>Home 150</td><td>150 Мбит/с</td><td>-</td><td>Стандарт</td><td>29 AZN</td></tr><tr><td>TV Премиум</td><td>-</td><td>230</td><td>Стандарт</td><td>28 AZN</td></tr><tr><td>Family Mix</td><td>250 Мбит/с</td><td>180</td><td>Расширенная</td><td>45 AZN</td></tr><tr><td>Ultra 4K</td><td>500 Мбит/с</td><td>260</td><td>Приоритетная</td><td>69 AZN</td></tr></tbody></table>
+    </section>
+
+    <section class="section grid grid-2 reveal">
+      <div class="calc glass"><p class="eyebrow">калькулятор</p><h2>Расчет стоимости</h2><div class="field"><label>Интернет</label><select id="calcInternet"><option value="19">Start 80 - 19 AZN</option><option value="29">Home 150 - 29 AZN</option><option value="59">Giga 1000 - 59 AZN</option></select></div><div class="field"><label>Телевидение</label><select id="calcTv"><option value="0">Без ТВ</option><option value="16">TV Комфорт - 16 AZN</option><option value="28">TV Премиум - 28 AZN</option></select></div><label><input type="checkbox" id="calcRouter"> Аренда роутера +6 AZN</label><br><label><input type="checkbox" id="calcSupport"> Приоритетная поддержка +9 AZN</label><h3>Итого: <span id="calcTotal">0 AZN/мес</span></h3></div>
+      <div class="promo"><p class="eyebrow">рекомендация</p><h2>Рекомендуемый пакет: Family Mix</h2><p>Оптимален для семьи: быстрый интернет, большой ТВ-пакет, кино и детские каналы.</p><button class="btn secondary" data-open-modal>Оформить пакет</button></div>
+    </section>
+  </main>
+
+  <footer class="footer"><div class="container footer__grid"><div><h3>КабельNet</h3><p>Подключение, биллинг, заявки и поддержка в единой информационной системе.</p><div class="payments"><i class="fa-brands fa-cc-visa"></i><i class="fa-brands fa-cc-mastercard"></i><i class="fa-brands fa-cc-paypal"></i></div></div><div><h3>Услуги</h3><ul><li>Интернет</li><li>ТВ</li><li>Комбо</li><li>Бизнес</li></ul></div><div><h3>Тарифы</h3><ul><li>Start</li><li>Home</li><li>Ultra</li><li>Business</li></ul></div><div><h3>Контакты</h3><ul><li>+994 12 555 44 33</li><li>support@kabelnet.az</li><li>Баку, ул. Низами 88</li></ul></div><div><h3>Галерея</h3><div class="mini-gallery"><img src="https://images.unsplash.com/photo-1606904825846-647eb07f5be2?auto=format&fit=crop&w=180&q=70" alt=""><img src="https://images.unsplash.com/photo-1597852074816-d933c7d2b988?auto=format&fit=crop&w=180&q=70" alt=""><img src="https://images.unsplash.com/photo-1593784991095-a205069470b6?auto=format&fit=crop&w=180&q=70" alt=""></div></div></div><div class="container footer__bottom"><span>© 2026 КабельNet</span><span>Карта сайта · Политика конфиденциальности</span></div></footer>
+  <div class="floating"><button class="icon-btn" id="toTop"><i class="fa-solid fa-arrow-up"></i></button><button class="icon-btn" data-open-modal><i class="fa-solid fa-comments"></i></button></div><div class="cookie glass"><p>Cookie помогают сохранять выбранные тарифы и настройки темы.</p><button class="btn" id="cookieAccept">Принять</button></div><div class="modal hide" id="connectModal"><div class="modal__box glass"><button class="icon-btn modal__close" data-close-modal><i class="fa-solid fa-xmark"></i></button><h2>Подключение услуги</h2><div class="field"><input placeholder="Имя"></div><div class="field"><input placeholder="Телефон"></div><button class="btn" data-close-modal>Отправить</button></div></div>
+  <script src="script.js"></script>
+</body>
+</html>
